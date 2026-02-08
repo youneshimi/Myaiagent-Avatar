@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Agent Widget — Demo</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 640px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      h1 { font-size: 1.5rem; }
+      .note {
+        background: #f0f9ff;
+        border: 1px solid #bae6fd;
+        border-radius: 8px;
+        padding: 1rem;
+        margin: 1rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>AI Agent Widget — Demo</h1>
+    <p>Le widget ci-dessous est chargé via un script unique et un custom element (Shadow DOM).</p>
+    <div class="note">
+      <strong>Phase 4 (TTS) :</strong> Toggle « Voice on / Voice off » dans l’en-tête (par défaut : on). Quand l’assistant répond, le texte s’affiche et, si la voix est activée, il est lu à voix haute via Azure Speech (même token que pour le micro). Statut « Speaking... » pendant la lecture ; erreurs (token, audio bloqué) affichées dans le statut.
+    </div>
+
+    <!-- Widget : script unique + custom element -->
+    <script src="../frontend-widget/dist/ai-widget.js"></script>
+    <ai-agent-widget api-base="http://localhost:8000"></ai-agent-widget>
+  </body>
+</html>
